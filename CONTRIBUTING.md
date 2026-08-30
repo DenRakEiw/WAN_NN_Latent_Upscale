@@ -7,7 +7,7 @@ Thank you for your interest in contributing! This document provides guidelines f
 ## 🚀 Quick Start
 
 1. **Fork the repository**
-2. **Clone your fork**: `git clone https://github.com/yourusername/wan_nn_latent.git`
+2. **Clone your fork**: `git clone https://github.com/DenRakEiw/WAN_NN_Latent_Upscale`
 3. **Create a branch**: `git checkout -b feature/your-feature-name`
 4. **Make your changes**
 5. **Test thoroughly**
@@ -16,7 +16,7 @@ Thank you for your interest in contributing! This document provides guidelines f
 ## 🎯 Ways to Contribute
 
 ### 🐛 Bug Reports
-- Use the [issue template](https://github.com/yourusername/wan_nn_latent/issues/new)
+- Use the [issue template](https://github.com/DenRakEiw/WAN_NN_Latent_Upscale/issues/new)
 - Include ComfyUI version, Python version, and GPU info
 - Provide steps to reproduce the issue
 - Include error messages and logs
@@ -56,7 +56,7 @@ pip install torch torchvision torchaudio --index-url https://download.pytorch.or
 ### Local Development
 ```bash
 # Clone your fork
-git clone https://github.com/yourusername/wan_nn_latent.git
+git clone https://github.com/DenRakEiw/WAN_NN_Latent_Upscale
 cd wan_nn_latent
 
 # Install in development mode
@@ -237,8 +237,8 @@ Brief description of changes
 ## 💬 Communication
 
 ### Getting Help
-- 💬 [GitHub Discussions](https://github.com/yourusername/wan_nn_latent/discussions)
-- 🐛 [Issues](https://github.com/yourusername/wan_nn_latent/issues)
+- 💬 [GitHub Discussions](https://github.com/DenRakEiw/WAN_NN_Latent_Upscale/discussions)
+- 🐛 [Issues](https://github.com/DenRakEiw/WAN_NN_Latent_Upscale/issues)
 - 📧 Email: your-email@example.com
 
 ### Community Guidelines

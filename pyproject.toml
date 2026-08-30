@@ -1,0 +1,17 @@
+[project]
+# Immutable once published: this is the node's permanent registry id.
+name = "universal-nn-latent-upscaler"
+description = "Neural-network latent upscaling for SD1.5, SDXL, Flux and Wan2.2 - trained networks instead of interpolation. Builds on Ttl's ComfyUi_NNLatentUpscale."
+version = "1.0.0"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+dependencies = ["torch>=1.13.0", "torchvision>=0.14.0", "numpy>=1.21.0", "pillow>=8.0.0"]
+
+[project.urls]
+Repository = "https://github.com/DenRakEiw/WAN_NN_Latent_Upscale"
+"Bug Tracker" = "https://github.com/DenRakEiw/WAN_NN_Latent_Upscale/issues"
+
+[tool.comfy]
+PublisherId = "denrakeiw"
+DisplayName = "Universal NN Latent Upscaler"
