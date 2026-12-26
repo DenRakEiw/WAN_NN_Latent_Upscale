@@ -1,5 +1,7 @@
 # 🚀 Universal NN Latent Upscaler for ComfyUI
 
+> 📦 **Also part of [DenRakEiw_Nodes](https://github.com/DenRakEiw/DenRakEiw_Nodes)**, my complete node pack, with the same models. There the node is called `Universal NN Latent Upscale *DRE`, so both can be installed side by side.
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![ComfyUI](https://img.shields.io/badge/ComfyUI-Compatible-green.svg)](https://github.com/comfyanonymous/ComfyUI)
