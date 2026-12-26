@@ -2,7 +2,7 @@
 
 > 📦 **Also part of [DenRakEiw_Nodes](https://github.com/DenRakEiw/DenRakEiw_Nodes)**, my complete node pack, with the same models. There the node is called `Universal NN Latent Upscale *DRE`, so both can be installed side by side.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![ComfyUI](https://img.shields.io/badge/ComfyUI-Compatible-green.svg)](https://github.com/comfyanonymous/ComfyUI)
 [![WIP](https://img.shields.io/badge/Status-WIP-orange.svg)](https://github.com/DenRakEiw/WAN_NN_Latent_Upscale)
@@ -190,7 +190,7 @@ force_reload = True  # Reloads model on every execution
 
 ## 📝 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the GNU General Public License v3.0 - see the [LICENSE](LICENSE) file for details. It builds on [Ttl's ComfyUi_NNLatentUpscale](https://github.com/Ttl/ComfyUi_NNLatentUpscale), which is GPL-3.0.
 
 ## 🙏 Acknowledgments
 

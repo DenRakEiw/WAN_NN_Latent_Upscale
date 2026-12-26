@@ -15,7 +15,7 @@ Features:
 - Memory efficient implementation
 
 Author: denrakeiw (based on Ttl's work)
-License: MIT
+License: GPL-3.0
 Repository: https://github.com/yourusername/wan_nn_latent
 """
 
@@ -27,7 +27,7 @@ __all__ = ["NODE_CLASS_MAPPINGS", "NODE_DISPLAY_NAME_MAPPINGS"]
 # Package metadata
 __version__ = "1.0.0"
 __author__ = "denrakeiw"
-__license__ = "MIT"
+__license__ = "GPL-3.0"
 __description__ = "Universal Neural Network Latent Upscaler for ComfyUI"
 __url__ = "https://github.com/yourusername/wan_nn_latent"
 
